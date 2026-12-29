@@ -399,6 +399,7 @@
 | [langwatch/langwatch](https://github.com/langwatch/langwatch) | 2,842 | TypeScript | The platform for LLM evaluations and AI agent testing |
 | [stanford-crfm/helm](https://github.com/stanford-crfm/helm) | 2,690 | Python | Holistic Evaluation of Language Models (HELM) is an open source Python |
 | [modelscope/evalscope](https://github.com/modelscope/evalscope) | 2,437 | Python | A streamlined and customizable framework for efficient large model (LL |
+| [neomundi-io/n8n-nodes-neomundi](https://github.com/neomundi-io/n8n-nodes-neomundi) | 0 | TypeScript | Compare ordered n8n mission manifests and inspect the observations underlying a run difference. |
 
 ---
 
